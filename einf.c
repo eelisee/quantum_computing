@@ -1,7 +1,7 @@
 #include <stdio.h> // (library in R, stdio.h wichtig f¨ur z.B. print-Befehle)
 #include <math.h> // (enth¨alt mathematische Funktionen wie sqrt,exp,log,...)
 
-int main() { // der Start eines jeden C-Programms
+int main() { // der Start eines jeden C-Programms   
     int z1, n1;
     double z2, z3, n2;
     z2 = z1 = 3; // auch in R moeglich: z2 <- z1 <- 3
